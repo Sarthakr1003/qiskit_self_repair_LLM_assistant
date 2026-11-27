@@ -5,7 +5,7 @@ It's planned for **about 12–15 minutes**, plus questions.
 
 > Slides: the "Qiskit Self-Repair LLM Assistant" deck (6 slides) follows the same order as this script:
 > 1 Cover · 2 Problem · 3 Solution · 4 Architecture · 5 Evaluation results · 6 Observations and limitations.
-> Repo: https://github.com/rishsoraganvi/qiskit_self_repair_LLM_assistant
+> Repo: https://github.com/Sarthakr1003/qiskit_self_repair_LLM_assistant
 
 ---
 
